@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Multimedia Designer · 3D Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="intro">
+  <p id="introSmall"></p>
+  <h1 id="introTitle"></h1>
+  <p id="introSub"></p>
+  <button id="start">Start the ride</button>
+  <p class="keys">W A S D / arrows to walk · Shift to run · drag to look · click billboards</p>
+</div>
+
+<div id="hud" hidden>
+  <div id="brand"><b id="hudName"></b><span class="stars">★★★★★</span></div>
+  <nav id="places" aria-label="Fast travel"></nav>
+  <div id="hint"></div>
+  <div id="pad"><button data-k="w">▲</button><button data-k="a">◀</button><button data-k="s">▼</button><button data-k="d">▶</button></div>
+</div>
+
+<div id="modal" hidden><div class="box"><button id="close" aria-label="Close">✕</button><div id="mbody"></div></div></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
